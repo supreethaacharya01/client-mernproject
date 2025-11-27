@@ -1,0 +1,56 @@
+.hero-gradient {
+  height: 100vh;
+  background: linear-gradient(135deg, #ff8fab, #ffe6eb, #b6d7ff);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  color: #222;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-content h1 {
+  font-size: 60px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 22px;
+  margin-bottom: 30px;
+}
+
+.hero-btn {
+  padding: 15px 40px;
+  border: none;
+  border-radius: 30px;
+  background-color: #ff4141;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  background-color: #ff7373;
+}
+
+.hero-images img {
+  position: absolute;
+  width: 300px;
+  transition: transform 3s ease-in-out;
+}
+
+.floating {
+  animation: float;
+}
+
+.Fashion { top: 4%; right: 10%; }
+.Kitchen { left:57%; bottom: 17%; }
+.electronics { top: 70%; right: 4%; }
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0px); }
+}
